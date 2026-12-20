@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Список заказов · Аптека РК6</title>
+  <link rel="icon" href="favicon.svg">
+  <link rel="stylesheet" href="style.css">
+  <script type="module" src="main.js"></script>
+</head>
+<body data-page="orders">
+  <header></header>
+  <main>
+    <div class="heading">
+      <h1>Заказы</h1>
+      <button class="primary" data-action="new">+ Новый заказ</button>
+    </div>
+    <p role="alert"></p>
+    <section id="items" aria-label="Список заказов"></section>
+    <p id="empty" hidden>Заказов пока нет.</p>
+  </main>
+
+  <template id="row">
+    <article class="entry">
+      <span class="number"></span>
+      <div>
+        <h2></h2>
+        <p class="details"></p>
+      </div>
+      <span class="prescription"></span>
+      <div class="actions">
+        <a class="outline" href="cart.html">Корзина</a>
+        <button data-action="edit">Изменить</button>
+        <button class="danger" data-action="delete">Удалить</button>
+      </div>
+    </article>
+  </template>
+</body>
+</html>

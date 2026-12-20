@@ -1,0 +1,246 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="0" height="0" style="position:absolute" aria-hidden="true">
+  <defs>
+    <radialGradient id="rxpack-shadow">
+      <stop stop-color="#2b4359" stop-opacity=".31"/>
+      <stop offset=".62" stop-color="#374c64" stop-opacity=".14"/>
+      <stop offset="1" stop-color="#4a5f76" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="rxpack-paper" x2=".92" y2=".42">
+      <stop stop-color="#fff"/><stop offset=".58" stop-color="#f9fafc"/><stop offset="1" stop-color="#e7edf3"/>
+    </linearGradient>
+    <linearGradient id="rxpack-side" x2="1" y2=".4">
+      <stop stop-color="#c1ceda"/><stop offset=".3" stop-color="#d4dce5"/><stop offset="1" stop-color="#aebcca"/>
+    </linearGradient>
+    <linearGradient id="rxpack-round">
+      <stop stop-color="#bec7cf"/><stop offset=".1" stop-color="#e7eaf0"/><stop offset=".32" stop-color="#fff"/><stop offset=".56" stop-color="#f9fbff"/><stop offset=".83" stop-color="#e3e8ed"/><stop offset=".97" stop-color="#b8c4cf"/><stop offset="1" stop-color="#ced7df"/>
+    </linearGradient>
+    <linearGradient id="rxpack-gloss">
+      <stop stop-color="#1b2a41" stop-opacity=".24"/><stop offset=".13" stop-color="#293d52" stop-opacity="0"/><stop offset=".3" stop-color="#fff" stop-opacity=".18"/><stop offset=".55" stop-color="#fff" stop-opacity="0"/><stop offset=".78" stop-color="#2b344b" stop-opacity=".04"/><stop offset="1" stop-color="#172f48" stop-opacity=".28"/>
+    </linearGradient>
+    <linearGradient id="rxpack-aqua" x2="1" y2=".42">
+      <stop stop-color="#0dd7bf"/><stop offset="1" stop-color="#009994"/>
+    </linearGradient>
+    <linearGradient id="rxpack-indigo" x2=".95" y2=".4">
+      <stop stop-color="#1b79d9"/><stop offset=".53" stop-color="#3654ce"/><stop offset="1" stop-color="#5e37b9"/>
+    </linearGradient>
+    <linearGradient id="rxpack-sea" x2=".3" y2="1">
+      <stop stop-color="#00cddc"/><stop offset=".6" stop-color="#009cd6"/><stop offset="1" stop-color="#0466b6"/>
+    </linearGradient>
+    <linearGradient id="rxpack-orange" x2=".3" y2="1">
+      <stop stop-color="#ffc433"/><stop offset=".6" stop-color="#ff8f05"/><stop offset="1" stop-color="#ed5c0e"/>
+    </linearGradient>
+    <pattern id="rxpack-ribs" width="2" height="21" patternUnits="userSpaceOnUse">
+      <path d="M0 0v21" stroke="#495769" stroke-opacity=".23" stroke-width=".8"/>
+      <path d="M1 0v21" stroke="#fff" stroke-opacity=".7" stroke-width=".65"/>
+    </pattern>
+    <g id="rxpack-mark" fill="currentColor">
+      <rect x="0" y="2.2" width="7.5" height="3.1" rx=".6"/>
+      <rect x="2.2" y="0" width="3.1" height="7.5" rx=".6"/>
+    </g>
+    <g id="rxpack-fruit">
+      <circle r="17" fill="#ee700c"/><circle r="15.7" fill="#fff5ba"/><circle r="14" fill="url(#rxpack-orange)"/>
+      <path d="M0-14V14M-14 0H14M-10-10L10 10M-10 10L10-10" fill="none" stroke="#fff5c9" stroke-width="1.3"/>
+      <circle r="2.4" fill="#fff7ca"/>
+      <path d="M-10-5l3 1M-5-10l1 3M4-10l-1 4M10-5L6-3M11 4L7 3M5 10L3 7M-5 10L-3 6M-11 5L-7 3" stroke="#ffce37" stroke-width="1.4" stroke-linecap="round"/>
+    </g>
+    <g id="rxpack-carton">
+      <ellipse cx="80" cy="108" rx="79" ry="11" fill="url(#rxpack-shadow)"/>
+      <ellipse cx="69" cy="110" rx="65" ry="4.5" fill="url(#rxpack-shadow)"/>
+      <g stroke="#c2ced6" stroke-width=".65" stroke-linejoin="round">
+        <path d="M11 35L34 25L148 28L124 39Z" fill="#f0f4f7"/>
+        <path d="M124 39L148 28V99L124 110Z" fill="url(#rxpack-side)"/>
+      </g>
+      <path d="M124 81L148 70V99L124 110Z" fill="currentColor"/>
+      <path d="M128 48L144 40M128 51L144 43M128 54L144 46M128 57L139 52" stroke="#82919f" stroke-width=".9"/>
+      <g transform="translate(11 35) skewY(2.03)" font-family="Arial, sans-serif">
+        <rect width="113" height="71" rx=".4" fill="url(#rxpack-paper)" stroke="#c2cdd5" stroke-width=".75"/>
+        <use href="#rxpack-mark" x="8" y="7"/>
+      </g>
+    </g>
+    <g id="rxpack-tablets">
+      <use href="#rxpack-carton"/>
+      <text x="30" y="49" font-family="Arial,sans-serif" fill="#708391" font-size="5.5" letter-spacing=".75">ТАБЛЕТКИ</text>
+    </g>
+    <g id="rxpack-jar">
+      <ellipse cx="81" cy="119" rx="53" ry="8" fill="url(#rxpack-shadow)"/>
+      <ellipse cx="80" cy="118" rx="39" ry="5" fill="url(#rxpack-shadow)"/>
+      <path d="M54 23V29C54 35 44 35 44 48V108Q44 117 51 118Q80 123 109 118Q116 117 116 108V48C116 35 106 35 106 29V23Z" fill="url(#rxpack-round)" stroke="#c3ccd7" stroke-width=".7"/>
+      <path d="M53 31Q80 35 107 31L106 26H54Z" fill="#7d8a93" opacity=".37"/>
+      <rect x="48" y="10" width="64" height="19" rx="3" fill="url(#rxpack-round)" stroke="#c6cbd1" stroke-width=".65"/>
+      <rect x="48.5" y="11" width="63" height="17" rx="2" fill="url(#rxpack-ribs)"/>
+      <ellipse cx="80" cy="10" rx="31" ry="2.8" stroke="#c6cfd8" stroke-width=".65" fill="#f4f7f9"/>
+      <path d="M50 44Q52 38 59 36" stroke="white" stroke-width="3" stroke-linecap="round" opacity=".85" fill="none"/>
+      <path d="M44 49Q80 52 116 49V109Q80 114 44 109Z" fill="#fff9ec"/>
+    </g>
+    <path id="rxpack-glass" d="M64 36H96V40C96 46 109 45 109 58V111Q109 117 104 118Q80 121 56 118Q51 117 51 111V58C51 45 64 46 64 40Z"/>
+    <g id="rxpack-drops">
+      <ellipse cx="80" cy="117" rx="47" ry="9" fill="url(#rxpack-shadow)"/>
+      <use href="#rxpack-glass" fill="#713913"/>
+      <rect x="59" y="12" width="42" height="24" rx="4" fill="url(#rxpack-round)" stroke="#c3ccd7"/>
+      <rect x="59" y="13" width="42" height="22" rx="4" fill="url(#rxpack-ribs)"/>
+      <path d="M56 53Q57 48 63 48" stroke="#dba466" stroke-width="3" fill="none" stroke-linecap="round"/>
+      <path d="M51 57Q80 60 109 57V108Q80 112 51 108Z" fill="url(#rxpack-paper)"/>
+      <path d="M51 57Q80 60 109 57V61Q80 64 51 61ZM51 84Q80 96 109 79V108Q80 112 51 108Z" fill="currentColor"/>
+      <use href="#rxpack-glass" fill="url(#rxpack-gloss)"/>
+    </g>
+  </defs>
+  <symbol id="rxpack-0" viewBox="0 0 160 130">
+    <use href="#rxpack-tablets" color="#007779"/>
+    <g transform="translate(11 35) skewY(2.03)" font-family="Arial, sans-serif">
+      <text x="7" y="31" fill="#183f52" font-size="16" font-weight="700" letter-spacing="-.6">Ибупрофен</text>
+      <path d="M0 47C48 54 78 19 113 38V71H0Z" fill="#89e8d9"/>
+      <path d="M0 51C50 55 75 25 113 42V71H0Z" fill="url(#rxpack-aqua)"/>
+      <path d="M0 62C46 69 82 35 113 58V71H0Z" fill="#008b8e" opacity=".55"/>
+      <path d="M0 60C48 66 71 31 113 52" stroke="#e2ffff" stroke-width=".65" fill="none" opacity=".78"/>
+      <g transform="translate(91 53)" fill="none" stroke="white">
+        <circle r="14" opacity=".38"/><circle r="10" opacity=".62"/><circle r="6" opacity=".88"/><circle r="2" fill="white"/>
+      </g>
+    </g>
+  </symbol>
+  <symbol id="rxpack-1" viewBox="0 0 160 130">
+    <use href="#rxpack-jar"/>
+    <path d="M44 79C69 76 76 93 116 72V109Q80 114 44 109Z" fill="url(#rxpack-orange)"/>
+    <path d="M44 49Q80 52 116 49V52Q80 55 44 52Z" fill="#ff9a18"/>
+    <text x="79.5" y="70" font-family="Arial, sans-serif" font-weight="700" font-size="11.4" letter-spacing="-.55" fill="#6a371b" text-anchor="middle">Витамин С</text>
+    <path d="M84 80Q87 68 103 72Q99 82 84 80" fill="#5c9b27"/>
+    <path d="M84 80Q90 75 99 74" stroke="#a7d345" fill="none"/>
+    <use href="#rxpack-fruit" transform="translate(78 92) rotate(-12)"/>
+    <path d="M44 49Q80 52 116 49V109Q80 114 44 109Z" fill="url(#rxpack-gloss)"/>
+  </symbol>
+  <symbol id="rxpack-2" viewBox="0 0 160 130">
+    <ellipse cx="80" cy="112" rx="75" ry="9" fill="url(#rxpack-shadow)"/>
+    <ellipse cx="85" cy="114" rx="61" ry="5" fill="url(#rxpack-shadow)"/>
+    <path d="M15 24L36 30L143 26L122 20Z" fill="#eef1fb" stroke="#c0cbd8" stroke-width=".7"/>
+    <path d="M15 24L36 30V115L15 107Z" fill="#2c418e"/>
+    <path d="M15 24L36 30V67L15 60Z" fill="url(#rxpack-side)"/>
+    <path d="M20 33L32 37M20 36L32 40M20 39L32 43M20 42L29 45" stroke="#8494a7" stroke-width=".9"/>
+    <g transform="translate(36 30) skewY(-2.14)" font-family="Arial, sans-serif">
+      <rect width="107" height="85" fill="url(#rxpack-paper)" stroke="#c5d1dc" stroke-width=".7"/>
+      <use href="#rxpack-mark" x="7" y="8" color="#5240b6"/>
+      <text x="18" y="14" fill="#635e96" font-size="5.5" letter-spacing=".8">КАПСУЛЫ</text>
+      <text x="6" y="31" fill="#1f3375" font-size="13" font-weight="bold" letter-spacing="-.52">Амоксициллин</text>
+      <path d="M0 37H107V85H0Z" fill="url(#rxpack-indigo)"/>
+      <path d="M0 37H51L17 85H0Z" fill="#36b2eb" opacity=".66"/>
+      <path d="M0 37H24L0 71Z" fill="#43c9ed"/>
+      <path d="M46 85L80 37H107L73 85Z" fill="#a276ff" opacity=".43"/>
+      <path d="M79 85L107 45V85Z" fill="#49239a" opacity=".58"/>
+      <g transform="translate(73 61) rotate(-35)" stroke="#fff" stroke-width="1.6">
+        <rect x="-18" y="-7.5" width="36" height="15" rx="7.5" fill="none"/>
+        <path d="M0-7.5H10.5A7.5 7.5 0 0 1 10.5 7.5H0Z" fill="#fff"/>
+      </g>
+    </g>
+  </symbol>
+  <symbol id="rxpack-3" viewBox="0 0 160 130">
+    <ellipse cx="77" cy="115" rx="68" ry="9" fill="url(#rxpack-shadow)"/>
+    <path d="M28 16L42 10L105 12L90 18Z" fill="#edf6ff" stroke="#bcccd9" stroke-width=".65"/>
+    <path d="M90 18L105 12V108L90 115Z" fill="url(#rxpack-side)" stroke="#bfccd7" stroke-width=".65"/>
+    <path d="M90 68L105 61V108L90 115Z" fill="#088bba"/>
+    <g transform="translate(28 16) skewY(1.85)" font-family="Arial,sans-serif">
+      <rect width="62" height="97" fill="url(#rxpack-paper)" stroke="#becbd8" stroke-width=".7"/>
+      <path d="M0 0H62V4H0Z" fill="#11c6d2"/>
+      <text x="31" y="28" font-size="10" font-weight="700" letter-spacing="-.4" fill="#075099" text-anchor="middle">Аквамарин</text>
+      <text x="31" y="38" font-size="5" letter-spacing="1" fill="#1476a5" text-anchor="middle">СПРЕЙ</text>
+      <path d="M0 47Q12 40 29 49T62 46V97H0Z" fill="#87e4f0"/>
+      <path d="M0 54Q12 46 31 53T62 50V97H0Z" fill="url(#rxpack-sea)"/>
+      <path d="M0 80C16 62 43 95 62 72M0 83C16 65 43 98 62 75M0 86C16 68 43 101 62 78" stroke="#c2fbff" stroke-width=".8" opacity=".85" fill="none"/>
+      <g fill="none" stroke="white" opacity=".72"><circle cx="13" cy="61" r="3"/><circle cx="21" cy="67" r="2"/><circle cx="18" cy="55" r="1"/></g>
+    </g>
+    <ellipse cx="107" cy="119" rx="28" ry="6" fill="url(#rxpack-shadow)"/>
+    <g stroke="#b7c6d3" stroke-width=".6">
+      <path d="M100 62L103 33Q104 30 107 30Q110 30 111 33L114 62Z" fill="url(#rxpack-round)"/>
+      <path d="M95 62L98 30Q99 25 107 25Q115 25 116 30L119 62Z" fill="#c4ebfa" opacity=".48"/>
+      <path d="M96 70Q96 74 89 78Q86 80 86 86V113Q86 120 94 120Q107 122 120 120Q128 120 128 113V86Q128 80 125 78Q118 74 118 70Z" fill="url(#rxpack-round)"/>
+      <rect x="94" y="59" width="26" height="13" rx="2" fill="url(#rxpack-round)"/>
+      <rect x="94" y="60" width="26" height="11" rx="1" fill="url(#rxpack-ribs)"/>
+    </g>
+    <path d="M86 85Q107 88 128 85V113Q107 116 86 113Z" fill="white"/>
+    <text x="107" y="96" fill="#075099" text-anchor="middle" font-family="Arial,sans-serif" font-size="6.4" letter-spacing="-.25" font-weight="bold">Аквамарин</text>
+    <path d="M86 99C103 94 105 108 128 98V113Q107 116 86 113Z" fill="url(#rxpack-sea)"/>
+    <path d="M86 85Q107 88 128 85V113Q107 116 86 113Z" fill="url(#rxpack-gloss)"/>
+  </symbol>
+  <symbol id="rxpack-4" viewBox="0 0 160 130">
+    <use href="#rxpack-tablets" color="#01599f"/>
+    <g transform="translate(11 35) skewY(2.03)">
+      <text x="7" y="31" fill="#12477d" font-family="Arial,sans-serif" font-weight="700" font-size="14">Парацетамол</text>
+      <path d="M0 37H113V71H0Z" fill="url(#rxpack-sea)"/>
+      <path d="M0 37H56L26 71H0Z" fill="#0a5da9"/>
+      <path d="M48 37H68L39 71H19Z" fill="#f8cf3d"/>
+      <circle cx="87" cy="54" r="13" fill="#eefbff"/>
+      <path d="M78 63L96 45" stroke="#90d3f2" stroke-width="2"/>
+    </g>
+  </symbol>
+  <symbol id="rxpack-5" viewBox="0 0 160 130">
+    <use href="#rxpack-drops" color="#15905d"/>
+    <text x="80" y="76" text-anchor="middle" fill="#136046" font-family="Arial,sans-serif" font-weight="700" font-size="11">Эвкалипт</text>
+    <path d="M80 101Q60 97 65 81Q81 85 80 101M81 97Q83 79 96 81Q94 93 81 97" fill="#a8df83"/>
+    <path d="M80 106Q80 95 69 87M79 100L92 85" stroke="#fff" fill="none"/>
+  </symbol>
+  <symbol id="rxpack-6" viewBox="0 0 160 130">
+    <use href="#rxpack-carton" color="#852254"/>
+    <g transform="translate(11 35) skewY(2.03)" font-family="Arial,sans-serif">
+      <text x="19" y="13" fill="#708391" font-size="5.5" letter-spacing=".75">КАПСУЛЫ</text>
+      <text x="7" y="31" fill="#721d4a" font-size="14" font-weight="700">Азитромицин</text>
+      <path d="M0 48Q74 59 113 36V71H0Z" fill="#eb7d90"/>
+      <path d="M0 53Q72 66 113 42V71H0Z" fill="#b5245f"/>
+      <path d="M45 71Q94 63 113 45V71Z" fill="#76285a"/>
+      <g transform="translate(80 54) rotate(-28)" stroke="#fff" stroke-width="1.5">
+        <rect x="-15" y="-6" width="30" height="12" rx="6" fill="none"/>
+        <path d="M0-6H9A6 6 0 0 1 9 6H0Z" fill="#fff"/>
+      </g>
+    </g>
+  </symbol>
+  <symbol id="rxpack-7" viewBox="0 0 160 130">
+    <use href="#rxpack-jar"/>
+    <path d="M44 49Q80 52 116 49V53Q80 56 44 53ZM44 71Q80 78 116 65V109Q80 114 44 109Z" fill="url(#rxpack-indigo)"/>
+    <g text-anchor="middle" font-family="Arial,sans-serif" font-weight="700">
+      <text x="80" y="67" font-size="13" fill="#201b69">Магний</text>
+      <text x="80" y="100" font-size="26" fill="#fff">Mg</text>
+    </g>
+    <path d="M44 49Q80 52 116 49V109Q80 114 44 109Z" fill="url(#rxpack-gloss)"/>
+  </symbol>
+  <symbol id="rxpack-8" viewBox="0 0 160 130">
+    <use href="#rxpack-tablets" color="#006c70"/>
+    <g transform="translate(11 35) skewY(2.03)">
+      <text x="7" y="31" font-family="Arial,sans-serif" font-weight="700" font-size="15" fill="#064c61">Метформин</text>
+      <path d="M0 37H113V71H0Z" fill="url(#rxpack-aqua)"/>
+      <path d="M0 37H38L72 71H0Z" fill="#026c80"/>
+      <path d="M0 37H12L46 71H0Z" fill="#004f6a"/>
+      <path d="M73 42H86L93 54 86 66H73L66 54ZM93 54H106L113 42M93 54H106L113 66" stroke="#d5fff4" fill="none"/>
+    </g>
+  </symbol>
+  <symbol id="rxpack-9" viewBox="0 0 160 130">
+    <ellipse cx="81" cy="118" rx="50" ry="7" fill="url(#rxpack-shadow)"/>
+    <g stroke="#c0cad8" stroke-width=".8" fill="url(#rxpack-round)">
+      <path d="M46 14H114L103 94 96 101H64L57 94Z"/>
+      <rect x="46" y="9" width="68" height="6" rx="1" fill="url(#rxpack-ribs)"/>
+      <rect x="59" y="99" width="42" height="18" rx="2"/>
+    </g>
+    <path d="M47 20H113L112 26H48ZM52 54Q80 47 108 63L103 94H57Z" fill="url(#rxpack-orange)"/>
+    <g font-family="Arial,sans-serif" text-anchor="middle">
+      <text x="80" y="38" font-size="11" font-weight="700" fill="#114474">Пантенол</text>
+      <text x="80" y="47" font-size="6" fill="#566a77" letter-spacing="1">КРЕМ</text>
+    </g>
+    <path d="M80 62Q64 83 80 85Q96 83 80 62Z" fill="#fff"/>
+    <path d="M46 14H114L103 94H57Z" fill="url(#rxpack-gloss)"/>
+  </symbol>
+  <symbol id="rxpack-10" viewBox="0 0 160 130">
+    <use href="#rxpack-tablets" color="#72378c"/>
+    <g transform="translate(11 35) skewY(2.03)">
+      <text x="7" y="31" font-family="Arial,sans-serif" font-size="16" font-weight="700" fill="#472d70">Лозартан</text>
+      <path d="M0 40Q30 31 70 42T113 39V71H0Z" fill="#ba9cdc"/>
+      <path d="M0 48Q40 38 80 50T113 47V71H0Z" fill="#71429c"/>
+      <path d="M0 57H43L49 51 54 64 62 42 68 57H113" fill="none" stroke="#fff" stroke-width="1.5"/>
+    </g>
+  </symbol>
+  <symbol id="rxpack-11" viewBox="0 0 160 130">
+    <use href="#rxpack-drops" color="#2184c0"/>
+    <text x="80" y="76" text-anchor="middle" fill="#165593" font-family="Arial,sans-serif" font-weight="700" font-size="10.2">Витамин D</text>
+    <circle cx="80" cy="94" r="9" fill="url(#rxpack-orange)"/>
+    <circle cx="80" cy="94" r="12" stroke="#ffe876" stroke-width="3" stroke-dasharray="1.7 3" fill="none"/>
+  </symbol>
+  <symbol id="rxpack-fallback" viewBox="0 0 160 130">
+    <use href="#rxpack-carton" color="#648195"/>
+    <path d="M11 77L124 81V110L11 106Z" fill="#7f99ac"/>
+    <use href="#rxpack-mark" transform="translate(54 60) scale(3.5)" color="#1b837c"/>
+  </symbol>
+</svg>

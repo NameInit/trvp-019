@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Корзина заказа · Аптека РК6</title>
+  <link rel="icon" href="favicon.svg">
+  <link rel="stylesheet" href="style.css">
+  <script type="module" src="main.js"></script>
+</head>
+<body data-page="cart">
+  <header></header>
+  <main>
+    <div class="heading">
+      <h1>Корзина<span id="order-number"></span></h1>
+      <a class="outline" href="index.html">+ Добавить препарат</a>
+    </div>
+    <div class="order-bar"></div>
+    <p role="alert"></p>
+    <section id="items" aria-label="Препараты в заказе"></section>
+    <p id="empty" hidden>В корзине пока нет препаратов.</p>
+    <div class="summary">
+      <strong>Всего упаковок — <span id="total">0</span></strong>
+      <a class="primary" href="orders.html">К заказам →</a>
+    </div>
+  </main>
+
+  <template id="row">
+    <article class="line-item">
+      <svg class="thumb" aria-hidden="true" viewBox="0 0 160 130"><use></use></svg>
+      <div>
+        <h2></h2>
+        <p class="details"></p>
+      </div>
+      <div class="buy"></div>
+      <div class="actions">
+        <button data-action="change">Изменить</button>
+        <button data-action="move">Перенести</button>
+        <button class="danger" data-action="remove">Удалить</button>
+      </div>
+    </article>
+  </template>
+</body>
+</html>
